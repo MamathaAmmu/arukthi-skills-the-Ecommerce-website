@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Arukthi Silks – Elegance Woven with Tradition</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ── TOP ANNOUNCEMENT BAR ── -->
+  <div id="announcement-bar">
+    <p>✨ Free Shipping on Orders Above ₹2,999 &nbsp;|&nbsp; Exclusive Festive Collection Now Live! &nbsp;|&nbsp; <a href="#collections">Shop Now →</a></p>
+  </div>
+
+  <!-- ── NAVIGATION ── -->
+  <header id="main-header">
+    <nav id="navbar">
+      <button id="mobile-menu-btn" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
+
+      <a href="#" id="logo">
+        <span class="logo-icon">✦</span>
+        <div class="logo-text">
+          <span class="logo-main">Arukthi Silks</span>
+          <span class="logo-tagline">Elegance Woven with Tradition</span>
+        </div>
+      </a>
+
+      <ul id="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li class="dropdown">
+          <a href="#collections">Collections <i class="fas fa-chevron-down"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="#collections" data-filter="silk">Silk Sarees</a></li>
+            <li><a href="#collections" data-filter="cotton">Cotton Sarees</a></li>
+            <li><a href="#collections" data-filter="designer">Designer Wear</a></li>
+            <li><a href="#collections" data-filter="festive">Festive Collection</a></li>
+          </ul>
+        </li>
+        <li><a href="#about">Our Story</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div id="nav-actions">
+        <button class="nav-icon-btn" id="search-toggle-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+        <button class="nav-icon-btn" id="wishlist-btn" aria-label="Wishlist">
+          <i class="fas fa-heart"></i>
+          <span class="badge" id="wishlist-count">0</span>
+        </button>
+        <button class="nav-icon-btn" id="cart-btn" aria-label="Cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="badge" id="cart-count">0</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Search Bar (hidden by default) -->
+    <div id="search-bar">
+      <div id="search-inner">
+        <i class="fas fa-search"></i>
+        <input type="text" id="search-input" placeholder="Search for sarees, fabrics, colours…" autocomplete="off" />
+        <button id="search-close-btn" aria-label="Close search"><i class="fas fa-times"></i></button>
+      </div>
+      <ul id="search-results"></ul>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer">
+    <div id="mobile-drawer-header">
+      <span class="logo-main">Arukthi Silks</span>
+      <button id="drawer-close-btn"><i class="fas fa-times"></i></button>
+    </div>
+    <ul id="mobile-nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#collections">All Collections</a></li>
+      <li><a href="#collections" data-filter="silk">Silk Sarees</a></li>
+      <li><a href="#collections" data-filter="cotton">Cotton Sarees</a></li>
+      <li><a href="#collections" data-filter="designer">Designer Wear</a></li>
+      <li><a href="#collections" data-filter="festive">Festive Collection</a></li>
+      <li><a href="#about">Our Story</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+  <div id="drawer-overlay"></div>
+
+  <!-- ── HERO SECTION ── -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="hero-gradient"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">New Festive Collection 2025</p>
+      <h1 class="hero-title">Elegance<br/><em>Woven with</em><br/>Tradition</h1>
+      <p class="hero-subtitle">Discover our exquisite range of handcrafted silk, cotton &amp; designer sarees — where every thread tells a story of heritage and artistry.</p>
+      <div class="hero-cta-group">
+        <a href="#collections" class="btn btn-primary">Explore Collections</a>
+        <a href="#about" class="btn btn-outline">Our Story</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">5,000+</span><span class="stat-label">Happy Customers</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">800+</span><span class="stat-label">Unique Designs</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">25+</span><span class="stat-label">Years of Craft</span></div>
+      </div>
+    </div>
+    <div class="hero-image-panel">
+      <div class="hero-img-frame">
+        <img src="https://sspark.genspark.ai/cfimages?u1=yfxtHeegdo67eNa1BOI8kLWcw%2Fgv8KToZnkpsFLtjD4bqz8dUw0nzTTVPsxaRShKJUwlH92bWTvPUY3133eqdoHOnL4CG55el%2BEn0vx%2FIX91nd6B%2FusPv6gDT0nwRJGJOjd3chhIXP3xnNkyWnmC4SJJyRHqifu%2FE2uVLjb0MinxEI1QbX1BQpF%2FctF2WaSQjzhqnlgjdW2BInL7egmDUXHy%2BGQ3DHMoIahZ6sR5GUR%2FrL2xGWQqgr1vdXXlTaQYA%2BcBrv0RTACSctt%2B&u2=hnWYJyT0vzt7CcOg" alt="Premium Silk Saree collection by Arukthi Silks" />
+        <div class="hero-img-badge">
+          <i class="fas fa-award"></i>
+          <span>Premium Quality</span>
+        </div>
+      </div>
+    </div>
+    <a href="#categories" class="scroll-indicator" aria-label="Scroll down">
+      <i class="fas fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ── CATEGORIES ── -->
+  <section id="categories">
+    <div class="section-header">
+      <p class="section-eyebrow">Browse By</p>
+      <h2 class="section-title">Our Collections</h2>
+      <div class="title-ornament"><span>✦</span></div>
+    </div>
+    <div class="categories-grid">
+      <article class="category-card" data-filter="silk">
+        <div class="category-img-wrap">
+          <img src="https://sspark.genspark.ai/cfimages?u1=NIe9bKS5qCvh%2BNKXzsr0ySwUGCyXkLrt8FlcakBH33AuaF%2FiG2xq9%2FZBezzoT8kXIM8AVee05vLu1GEyHLqXVqRrCa2FLszsX4ifCt0h9SsEw5rs%2FhoZ82fg53toThfoHpvw23FzXHIZmsN6Uj4vvwBjhe9TJdauyvwRu1LQsdFMbmHrSieC0QsaUro7GCrc5jIH8TrAx8kgJ8cJYoaJGcCgDUwrRgrbnIxXGXmLLXlO4asdgAvn1iPz4S5Xwmzks7IOaNBH1jE2%2BY5nTj2dmO0pAXKg6iRyCqUQqzR%2F&u2=FW9m9OmSGZuZKeP4" alt="Silk Sarees" />
+          <div class="category-overlay">
+            <a href="#collections" class="btn-category" data-filter="silk">Shop Silk</a>
+          </div>
+        </div>
+        <h3>Silk Sarees</h3>
+        <p>Kanjivaram · Banarasi · Tussar</p>
+      </article>
+      <article class="category-card" data-filter="cotton">
+        <div class="category-img-wrap">
+          <img src="https://sspark.genspark.ai/cfimages?u1=Bcxp6f0%2FQ8JPbJhVL8LL%2FvcJZTB56JC%2BtteOExZybP%2F4To22CgESbPdS93RViZb0zffjIb43%2B%2B%2FaRFhDUM1QqMXcvxkaBjH5pKuCdFvAHA%3D%3D&u2=1lbYuZkiPLn8Ge2a" alt="Cotton Sarees" />
+          <div class="category-overlay">
+            <a href="#collections" class="btn-category" data-filter="cotton">Shop Cotton</a>
+          </div>
+        </div>
+        <h3>Cotton Sarees</h3>
+        <p>Handloom · Khadi · Jamdani</p>
+      </article>
+      <article class="category-card" data-filter="designer">
+        <div class="category-img-wrap">
+          <img src="https://sspark.genspark.ai/cfimages?u1=f6uamKS4x%2BhIk8U5FnzP1wmBffoNq6mq0kDEJI0uUWVP8kAlpgS4czL2uqtxDrK7Wr4ED%2FvTSOZ4PiC%2BMLv1Jk5uuc8XbNmPkS%2FXEi7hg62L4LoU47ubtNI6%2BcaL5vmwGpXXJwSWP7lJLrQ%3D&u2=CDpo38UttNICebkl" alt="Designer Sarees" />
+          <div class="category-overlay">
+            <a href="#collections" class="btn-category" data-filter="designer">Shop Designer</a>
+          </div>
+        </div>
+        <h3>Designer Wear</h3>
+        <p>Contemporary · Fusion · Embroidered</p>
+      </article>
+      <article class="category-card" data-filter="festive">
+        <div class="category-img-wrap">
+          <img src="https://sspark.genspark.ai/cfimages?u1=QlPAIg3JPxHyiyFSvSiiaQqLMXWeyNxD4EvnQfIbWcZyd9qtJWlzFyehFm%2BzVuqrETIcqQFA%2B6WFO6WlVsIOyrodY3S%2FHhRAesZQ8WAf2mfGwaIKKtkjB4zPK158rwy0%2FAWnACPuQj3bi1Hdq%2BW6&u2=UUDBhaPUfzfSznPk" alt="Festive Sarees" />
+          <div class="category-overlay">
+            <a href="#collections" class="btn-category" data-filter="festive">Shop Festive</a>
+          </div>
+        </div>
+        <h3>Festive Collection</h3>
+        <p>Bridal · Wedding · Celebration</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ── FEATURED PRODUCTS ── -->
+  <section id="collections">
+    <div class="section-header">
+      <p class="section-eyebrow">Handpicked for You</p>
+      <h2 class="section-title">Featured Sarees</h2>
+      <div class="title-ornament"><span>✦</span></div>
+    </div>
+
+    <!-- Filter Tabs -->
+    <div class="filter-tabs">
+      <button class="filter-tab active" data-filter="all">All</button>
+      <button class="filter-tab" data-filter="silk">Silk</button>
+      <button class="filter-tab" data-filter="cotton">Cotton</button>
+      <button class="filter-tab" data-filter="designer">Designer</button>
+      <button class="filter-tab" data-filter="festive">Festive</button>
+    </div>
+
+    <!-- Products Grid -->
+    <div id="products-grid" class="products-grid"></div>
+
+    <div class="view-all-wrap">
+      <button id="load-more-btn" class="btn btn-outline-dark">Load More</button>
+    </div>
+  </section>
+
+  <!-- ── WHY CHOOSE US ── -->
+  <section id="why-us">
+    <div class="why-us-inner">
+      <div class="section-header light">
+        <p class="section-eyebrow">Why Arukthi Silks?</p>
+        <h2 class="section-title">Crafted with Love &amp; Care</h2>
+        <div class="title-ornament"><span>✦</span></div>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-gem"></i></div>
+          <h3>Pure Authenticity</h3>
+          <p>Every saree is sourced directly from master weavers, guaranteeing 100% authentic fabrics and genuine craftsmanship.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-truck"></i></div>
+          <h3>Safe Delivery</h3>
+          <p>Carefully packaged and delivered to your doorstep with love. Free shipping on orders above ₹2,999.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-undo-alt"></i></div>
+          <h3>Hassle-Free Returns</h3>
+          <p>Not satisfied? We offer easy 15-day returns and exchanges because your happiness comes first.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-headset"></i></div>
+          <h3>Dedicated Support</h3>
+          <p>Our style experts are available 7 days a week to help you find the perfect saree for every occasion.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+          <h3>Secure Payments</h3>
+          <p>Shop with complete confidence using our encrypted payment gateway supporting all major payment methods.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-certificate"></i></div>
+          <h3>Certified Quality</h3>
+          <p>All silk sarees come with authenticity certificates, ensuring you receive exactly what you pay for.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT / OUR STORY ── -->
+  <section id="about">
+    <div class="about-inner">
+      <div class="about-image-col">
+        <div class="about-img-wrap">
+          <img src="https://sspark.genspark.ai/cfimages?u1=1VvZ8jwrkQfOUFoJ1TBooa0rywAa58IutGMUK9ky3UPAUGCkyCo8c5KUdI6nbgBcu6ZybEPy5D8qB37Kg4N4VirPZq9C6CzlJ2d5ART53g3bBNfOu%2FnQ2r8JVJ0c4s1pjn1BcocmjwuYIauTjQaQQ%2BdUxN31a735P1FBgAOF6zXg7iq7wsIMLmQuDgByZDP4UqQLV84yWwoQk8Y8Q%2BJkRQJfGhPWMGJCpNzcPBMk%2FV0jn26wJ6JEzNvzGE9g35gI3L920MTfAsSO%2BIrFvJrP5bva1Q%3D%3D&u2=s1zLIJBytvyV3FDw" alt="Our weaving heritage" />
+          <div class="about-badge">
+            <span class="badge-year">Est.</span>
+            <span class="badge-num">2000</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-text-col">
+        <p class="section-eyebrow">Our Story</p>
+        <h2 class="section-title dark">A Legacy of <em>Timeless</em> Elegance</h2>
+        <div class="title-ornament dark"><span>✦</span></div>
+        <p class="about-lead">Born from a deep love for India's textile heritage, Arukthi Silks has spent over two decades weaving together tradition and modernity.</p>
+        <p class="about-body">We work closely with artisan communities across Tamil Nadu, Varanasi, West Bengal, and Odisha — ensuring every saree that reaches you carries the soul of its maker. From the golden threads of Kanjivaram to the delicate weaves of Jamdani, our collection is a celebration of India's unparalleled craftsmanship.</p>
+        <p class="about-body">Today, Arukthi Silks serves customers across India and worldwide, making it easier than ever to own a piece of living heritage.</p>
+        <div class="about-highlights">
+          <div class="highlight">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Sourced from 12+ weaving regions</span>
+          </div>
+          <div class="highlight">
+            <i class="fas fa-users"></i>
+            <span>Supporting 200+ artisan families</span>
+          </div>
+          <div class="highlight">
+            <i class="fas fa-leaf"></i>
+            <span>Eco-conscious packaging</span>
+          </div>
+        </div>
+        <a href="#collections" class="btn btn-primary">Explore Our Sarees</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TESTIMONIALS ── -->
+  <section id="reviews">
+    <div class="section-header">
+      <p class="section-eyebrow">Voices of Joy</p>
+      <h2 class="section-title">What Our Customers Say</h2>
+      <div class="title-ornament"><span>✦</span></div>
+    </div>
+    <div class="reviews-rating-summary">
+      <div class="overall-rating">
+        <span class="rating-big">4.9</span>
+        <div class="stars-big">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+        </div>
+        <span class="rating-label">Based on 2,400+ reviews</span>
+      </div>
+      <div class="rating-bars">
+        <div class="rating-bar-row"><span>5 ★</span><div class="bar-track"><div class="bar-fill" style="width:82%"></div></div><span>82%</span></div>
+        <div class="rating-bar-row"><span>4 ★</span><div class="bar-track"><div class="bar-fill" style="width:12%"></div></div><span>12%</span></div>
+        <div class="rating-bar-row"><span>3 ★</span><div class="bar-track"><div class="bar-fill" style="width:4%"></div></div><span>4%</span></div>
+        <div class="rating-bar-row"><span>2 ★</span><div class="bar-track"><div class="bar-fill" style="width:1%"></div></div><span>1%</span></div>
+        <div class="rating-bar-row"><span>1 ★</span><div class="bar-track"><div class="bar-fill" style="width:1%"></div></div><span>1%</span></div>
+      </div>
+    </div>
+    <div id="reviews-carousel" class="reviews-grid"></div>
+  </section>
+
+  <!-- ── NEWSLETTER ── -->
+  <section id="newsletter">
+    <div class="newsletter-inner">
+      <div class="newsletter-icon"><i class="fas fa-envelope-open-text"></i></div>
+      <h2>Stay in the Loop</h2>
+      <p>Subscribe to receive exclusive offers, new arrivals, and style inspiration straight to your inbox.</p>
+      <form id="newsletter-form" novalidate>
+        <div class="newsletter-input-group">
+          <input type="email" id="nl-email" placeholder="Enter your email address" required />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </div>
+        <p class="newsletter-note"><i class="fas fa-lock"></i> No spam, ever. Unsubscribe anytime.</p>
+      </form>
+      <p id="nl-success" class="nl-success" style="display:none">🎉 Thank you for subscribing! Welcome to the Arukthi family.</p>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section id="contact">
+    <div class="contact-inner">
+      <div class="section-header">
+        <p class="section-eyebrow">Get In Touch</p>
+        <h2 class="section-title">We'd Love to Hear From You</h2>
+        <div class="title-ornament"><span>✦</span></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4>Visit Our Store</h4>
+              <p>42, Silk Market Lane, T. Nagar,<br/>Chennai – 600 017, Tamil Nadu</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+            <div>
+              <h4>Call Us</h4>
+              <p>+91 98400 12345<br/>Mon – Sat, 10 AM – 7 PM</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email Us</h4>
+              <p>hello@arukhtisilks.com<br/>support@arukhtisilks.com</p>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cf-name">Full Name</label>
+              <input type="text" id="cf-name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="cf-email">Email Address</label>
+              <input type="email" id="cf-email" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="cf-phone">Phone Number</label>
+            <input type="tel" id="cf-phone" placeholder="+91 98765 43210" />
+          </div>
+          <div class="form-group">
+            <label for="cf-message">Message</label>
+            <textarea id="cf-message" rows="4" placeholder="Tell us what you're looking for…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">Send Message <i class="fas fa-paper-plane"></i></button>
+          <p id="cf-success" class="cf-success" style="display:none">✅ Your message has been sent! We'll get back to you soon.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer id="main-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="logo-icon">✦</span>
+          <span class="logo-main">Arukthi Silks</span>
+        </div>
+        <p class="footer-tagline">Where every thread carries the soul of India's rich textile heritage.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-links-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h4>Collections</h4>
+        <ul>
+          <li><a href="#collections" data-filter="silk">Silk Sarees</a></li>
+          <li><a href="#collections" data-filter="cotton">Cotton Sarees</a></li>
+          <li><a href="#collections" data-filter="designer">Designer Wear</a></li>
+          <li><a href="#collections" data-filter="festive">Festive Collection</a></li>
+          <li><a href="#collections">New Arrivals</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h4>Customer Care</h4>
+        <ul>
+          <li><a href="#">Track Your Order</a></li>
+          <li><a href="#">Returns & Exchange</a></li>
+          <li><a href="#">Shipping Policy</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">FAQs</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Arukthi Silks. All rights reserved. Designed with ❤️ in India.</p>
+      <div class="payment-icons">
+        <img src="https://cdn.jsdelivr.net/npm/payment-icons@1.1.0/min/flat/visa.svg" alt="Visa" />
+        <img src="https://cdn.jsdelivr.net/npm/payment-icons@1.1.0/min/flat/mastercard.svg" alt="Mastercard" />
+        <img src="https://cdn.jsdelivr.net/npm/payment-icons@1.1.0/min/flat/rupay.svg" alt="RuPay" />
+        <img src="https://cdn.jsdelivr.net/npm/payment-icons@1.1.0/min/flat/upi.svg" alt="UPI" />
+      </div>
+    </div>
+  </footer>
+
+  <!-- ── CART DRAWER ── -->
+  <aside id="cart-drawer" role="dialog" aria-label="Shopping cart">
+    <div id="cart-drawer-header">
+      <h3><i class="fas fa-shopping-bag"></i> My Cart</h3>
+      <button id="cart-close-btn" aria-label="Close cart"><i class="fas fa-times"></i></button>
+    </div>
+    <div id="cart-items-container"></div>
+    <div id="cart-footer">
+      <div class="cart-total-row">
+        <span>Subtotal</span>
+        <span id="cart-subtotal">₹0</span>
+      </div>
+      <div class="cart-total-row">
+        <span>Shipping</span>
+        <span id="cart-shipping">Free</span>
+      </div>
+      <div class="cart-total-row total">
+        <span>Total</span>
+        <span id="cart-total">₹0</span>
+      </div>
+      <button class="btn btn-primary full-width" id="checkout-btn">Proceed to Checkout <i class="fas fa-arrow-right"></i></button>
+      <button class="btn btn-outline-dark full-width" id="continue-shopping-btn">Continue Shopping</button>
+    </div>
+    <div id="cart-empty" style="display:none">
+      <i class="fas fa-shopping-bag empty-icon"></i>
+      <p>Your cart is empty</p>
+      <a href="#collections" class="btn btn-primary">Start Shopping</a>
+    </div>
+  </aside>
+
+  <!-- ── WISHLIST DRAWER ── -->
+  <aside id="wishlist-drawer" role="dialog" aria-label="Wishlist">
+    <div id="wishlist-drawer-header">
+      <h3><i class="fas fa-heart"></i> My Wishlist</h3>
+      <button id="wishlist-close-btn" aria-label="Close wishlist"><i class="fas fa-times"></i></button>
+    </div>
+    <div id="wishlist-items-container"></div>
+    <div id="wishlist-empty" style="display:none">
+      <i class="fas fa-heart empty-icon"></i>
+      <p>Your wishlist is empty</p>
+      <a href="#collections" class="btn btn-primary">Discover Sarees</a>
+    </div>
+  </aside>
+
+  <!-- OVERLAY for drawers -->
+  <div id="side-overlay"></div>
+
+  <!-- ── PRODUCT MODAL ── -->
+  <div id="product-modal" role="dialog" aria-modal="true" aria-label="Product details">
+    <div id="product-modal-inner">
+      <button id="modal-close-btn" aria-label="Close"><i class="fas fa-times"></i></button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+  <div id="modal-bg"></div>
+
+  <!-- ── TOAST ── -->
+  <div id="toast-container"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
